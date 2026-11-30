@@ -40,6 +40,7 @@ su carpeta `user`) y lleva el runtime de Visual C++.
 | X | modo cabina |
 | Y | modo cabina con computadora de puntería (pulsar para activar y desactivar); en menús, descripción audio |
 | Grip derecho + stick derecho arriba / abajo | acercar la cámara |
+| Stick izquierdo Moverte/apuntar |
 | Grip izquierdo + stick izquierdo | dar órdenes a tu escuadrón (la cruceta) |
 | Gatillos | acelerar y frenar |
 
