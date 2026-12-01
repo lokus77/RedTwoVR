@@ -35,6 +35,8 @@ A gamepad is NOT required; you can play using the Quest/Pico 4 controls.
 
 ### Touch controls
 
+![Rogue Leader controls](docs/Rogue%20Leader%20controls.png)
+
 | Control | In flight |
 |---|---|
 | A | fire lasers |

@@ -35,6 +35,8 @@ No es necesario un gamepad, se puede jugar con los controles de quest/pico4
 
 ### Mandos Touch
 
+![Guía de controles de Rogue Leader](docs/Gu%C3%ADa%20de%20controles%20de%20Rogue%20Leader.png)
+
 | Control | En vuelo |
 |---|---|
 | A | dispara láser |
