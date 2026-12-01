@@ -85,57 +85,11 @@ symbols, DLLs, a readme) for your own use on another PC.
 
 ### Playing
 
-- **Launcher**: Red Two opens on its settings (the same pages as the in-game menu) before the
-  game starts. Start game (the first row) or the controller's START launches it. Turn off
-  "Show launcher at start" there to go straight into the game from then on; the in-game menu
-  (F1 or Back) has the same switch and "Back to launcher". `--launcher` / `--no-launcher` override
-  the setting for one start. A reset from the menu goes straight back into the game.
-- Gamepads work through SDL (with rumble), also while the window is in the background. On an
-  Xbox-style pad the face buttons follow the GameCube positions: A = A (fire), X (left) = B,
-  B (right) = X, Y = Y; LT/RT = L/R (throttle and brake), LB and RB = Z (hold with the stick to roll),
-  right stick = C-stick, Menu = Start (a PlayStation
-  controller: cross = A, circle = B, square = X, triangle = Y). Keyboard: WASD or arrows steer, Space = A (fire),
-  Left Shift = B, E = X, Q = Y, R = Z, 1/2 = L/R, Enter = Start, IJKL = C-stick, TFGH = D-pad.
-- The game's button prompts show your controller's buttons (the one each GameCube button is
-  bound to, e.g. "PRESS (Y)" and SELECT CRAFT's "(B) > pilot"): the PlayStation symbols on a
-  PS3 / PS4 / PS5 controller, the Switch letters on a Switch Pro Controller or Joy-Cons, the Xbox
-  buttons on any other, and SELECT CRAFT's C-stick becomes the right stick. F1 > Controls >
-  Button prompts picks Automatic, Xbox, PlayStation, Switch or the original GameCube ones.
-- **Sticks** (F1 > Controls): the control stick and the C-stick each have a sensitivity (25-200%)
-  and a round deadzone (0-50%; the output grows from zero at its edge), and the stick's whole
-  travel past the deadzone is the game's range. **Response** sets how the craft's turning follows
-  the control stick: the game's own GameCube curve (default), Smooth (gentle near the center,
-  building up evenly to full speed) or Linear. A meter for each stick shows where it is and what the
-  game gets (the turn and pitch speed for the control stick). **Invert Y axis** makes the stick climb when
-  pushed up and dive when pulled down, in flight only (the menus keep up = up).
-- **Triggers**: L and R are analog, as on a GameCube controller: throttle and brake build up over
-  the whole pull, and the click at the end gives full boost or full brake. **Move trigger clicks to
-  LB / RB** (Controls) puts the clicks on the bumpers instead, so the triggers only throttle and
-  brake (roll, Z, then moves to the right stick click). Bars on the Controls page show both
-  triggers and what the game gets.
-- **Gyro aiming** (Controls): turn and tilt the controller to steer in flight, on top of the stick,
-  with the Steam Deck, a DualSense, DualShock 4 or Switch Pro Controller (Xbox controllers have no
-  gyro): always on, while a button is held, toggled, or off while held - the Deck's left stick
-  touch or a finger on the touchpad keeps it on while it rests there. Steam Input hides the gyro:
-  turn it off for Red Two (Properties > Controller).
-- F11 or Alt+Enter toggles fullscreen; `--fullscreen` starts that way.
-- **Graphics** (F1, DISPLAY): internal resolution up to 4K, 4x MSAA anti-aliasing (from the next
-  start; WebGPU offers no other sample count) and anisotropic filtering up to 16x. **Widescreen**
-  (16:9, 16:10, 21:9 or the window's shape) widens the 3D view, puts the flight HUD at the screen
-  edges and fills the screen in cutscenes (**Cinematic bars** keeps them in their 2.1:1 cinema
-  frame with black bars instead); wider windows get bars at the sides. **Frame rate**: 60,
-  90, 120 or 144 frames a second, the game at its normal speed. **V-Sync** (off by default) shows
-  each frame in step with the display's refresh: no tearing, a little more input lag. With it on, a
-  frame rate at or above the display's refresh runs at the refresh (144 on a 120 Hz display: 120),
-  and cutscene skips still run at full speed.
+- The VR mod is oriented to play with quest/pico controllers. You can use Gamepads too. 
+ 
 - **Cutscenes** (F1, GAMEPLAY): with Skippable cutscenes on, hold B for 2 seconds in the opening
-  crawl or a cutscene to skip it (a ring in the corner fills while you hold); holding B also skips
-  the intro at start. Skip intro logos reaches the title in about 10 seconds by itself.
-- **Special Features**: the documentary and the teaser play at their own speed at any frame rate;
-  left / right jumps 5 seconds, and A, B or START pauses them (CONTINUE / BACK). While the audio
-  commentary plays in a mission, L3 (keyboard C; F1 > Controls > Hotkeys) pauses it.
-- **The mouse** works in the game's own menus: point at an item to select it, click for A, right
-  click for B, and the wheel moves up and down (also on the pause screen and in the art gallery).
+  crawl or a cutscene to skip it
+  
 - **Loading**: Fast loading (Gameplay, on) reads the disc at SSD speed instead of the GameCube
   drive's 3 MB/s. The disc image is read ahead of the game on a thread of its own, so it can sit on
   a hard disk or a network drive without the game stuttering while it streams music and voices.
@@ -152,17 +106,6 @@ symbols, DLLs, a readme) for your own use on another PC.
   hall, documentary, audio commentary, credits, black and white - kept in the game's save as
   if the codes had been entered.
 - **Reset game**, **Back to launcher** and **Quit to desktop** are on the menu's first tab, GAME.
-- **Save states**: Back + RB saves, Back + LB loads, Back + D-pad right / left picks the slot
-  (8 slots; keyboard F5 / F8, F7 / F6). F1 > Controls has the slot, save / load buttons and the
-  hotkeys, each any combination of buttons (or keys) held together: pick the row, press A, hold
-  the buttons, let go. On a controller Back alone (released with nothing else pressed) still
-  opens the menu. States live in the user folder's `states` and also load after a restart, but
-  only into the same build of Red Two (a rebuild makes them "OLD"). The memory card is not part
-  of a state: loading one does not undo the game's own saves.
-- Saves go to the user folder's `saves/GSWE64_A.raw` (slot A; a new card comes formatted and the
-  game makes its save at the first start without asking). A
-  `.raw` card from Dolphin or Nintendont can be copied there as it is, whatever its size (59 to
-  2043 blocks). `R2_CARD_A=<path>` uses another card image.
 - **Mods** (F1, MODS tab): texture packs in Dolphin's format go in the user folder's
   `textures\` (a `GSWE64` folder inside, exactly as in Dolphin's
   `Load\Textures`; `.dds` and `.png`, mip files and wildcards work), or stay wherever you unpacked
