@@ -31,6 +31,8 @@ su carpeta `user`) y lleva el runtime de Visual C++.
 - **Vibración** en los dos mandos Touch: láser flojo, torpedos fuerte, daño según el golpe, y una
   vibración larga cuando tu nave explota.
 
+No es necesario un gamepad, se puede jugar con los controles de quest/pico4
+
 ### Mandos Touch
 
 | Control | En vuelo |
