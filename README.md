@@ -31,6 +31,8 @@ folder) and brings the Visual C++ runtime with it.
 - **Haptics** on both Touch controllers: lasers faint, torpedoes hard, damage by the size of the
   hit, and a long rumble when your craft blows up.
 
+A gamepad is NOT required; you can play using the Quest/Pico 4 controls.
+
 ### Touch controls
 
 | Control | In flight |
