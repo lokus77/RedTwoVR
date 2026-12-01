@@ -43,7 +43,7 @@ A gamepad is NOT required; you can play using the Quest/Pico 4 controls.
 | Y | cockpit view with the targeting computer (press to turn it on and off); in menus, audio description |
 | Right grip + right stick up / down | move the camera closer |
 | Left grip + left stick | give orders to your squadron (the d-pad) |
-| Left left | move/aim|
+| Left stick | move/aim|
 | Triggers | throttle and brake |
 
 ## Spanish
